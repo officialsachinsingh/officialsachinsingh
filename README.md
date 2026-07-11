@@ -21,7 +21,7 @@
 <a href="https://linkedin.com/in/sachin-singh-a6159b2b7/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sachin-singh-a6159b2b7/" height="30" width="40" /></a>
 <a href="https://fb.com/profile.php?id=100017165984548&mibextid=zbwkwl" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="profile.php?id=100017165984548&mibextid=zbwkwl" height="30" width="40" /></a>
 <a href="https://instagram.com/singhsachin_03?igsh=mtnnbgvsbnzodmmwdg==" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="singhsachin_03?igsh=mtnnbgvsbnzodmmwdg==" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/@tipsandtricks7690?si=ghyvjbeijlgtxqpv" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@tipsandtricks7690?si=ghyvjbeijlgtxqpv" height="30" width="40" /></a>
+<a href="https://www.youtube.com/@sushx_27k" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@tipsandtricks7690?si=ghyvjbeijlgtxqpv" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
