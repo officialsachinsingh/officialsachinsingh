@@ -6,11 +6,11 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=officialsachinsingh" alt="officialsachinsingh" /></a> </p>
 
-- 🌱 I’m currently learning **C#,JAVASCRIPT**
+- 🌱 I’m currently learning **Python Backend Development with Django & Django REST Framework**
 
 - 👨‍💻 All of my projects are available at [https://github.com/officialsachinsingh](https://github.com/officialsachinsingh)
 
-- 💬 Ask me about **HTML,C**
+- 💬 Ask me about **HTML,C,CSS,Javascript,Php,MYSQL,PostgreSQL**
 
 - 📫 How to reach me **sachinsing0523@gmail.com**
 
