@@ -4,9 +4,11 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0e75b6&height=160§ion=header&text=Sachin%20Kumar%20Singh&fontColor=ffffff&fontSize=42&fontAlignY=40" alt="Sachin Kumar Singh" />
 
 <!-- Typing Animation Subtitle -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=21&pause=1200&color=0E75B6¢er=true&vCenter=true&width=680&lines=Python+%26+Django+Developer;DRF+%26+PostgreSQL+Backend+Engineer;Digital+Marketing+%26+SEO+Specialist;Graphic+Designer+%7C+DJI+Drone+Instructor" alt="Typing SVG" />
-</a>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1200&color=0E75B6¢er=true&vCenter=true&width=680&lines=Python+and+Django+Developer;DRF+and+PostgreSQL+Backend+Engineer;Digital+Marketing+and+SEO+Specialist;Graphic+Designer+%E2%80%A2+DJI+Drone+Instructor" alt="Typing SVG" />
+  </a>
+</p>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=officialsachinsingh&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
@@ -68,7 +70,7 @@
   <img src="https://img.shields.io/badge/Digital%20Marketing-FF6B00?style=for-the-badge" alt="Digital Marketing" />
   <img src="https://img.shields.io/badge/SEO-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="SEO" />
   <img src="https://img.shields.io/badge/Social%20Media-E4405F?style=for-the-badge" alt="Social Media" />
-  <img src="https://img.shields.io/badge/Graphic%20Design-9B59B6?style=for-the-badge" alt="Graphic Design" />
+  <img src="https://img.shields.io/badge/Graphic%20Design-9B59B6?style=for-the-badge&logo=canva&logoColor=white" alt="Graphic Design" />
   <img src="https://img.shields.io/badge/DJI%20Drone%20Instructor-000000?style=for-the-badge&logo=dji&logoColor=white" alt="DJI Drone Instructor" />
 </p>
 
